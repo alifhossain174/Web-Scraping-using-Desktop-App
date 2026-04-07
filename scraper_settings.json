@@ -1,0 +1,5 @@
+{
+  "cdp_url": "http://127.0.0.1:9222",
+  "output_file": "serversupply_memory.xlsx",
+  "sheet_name": "data"
+}
